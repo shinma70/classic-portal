@@ -1,38 +1,6 @@
 {
- "updated": "2026-12-12T19:55",
+ "updated": "2026-12-13T18:01",
  "concerts": [
-  {
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "第748回 定期演奏会",
-   "series": "定期演奏会",
-   "hall": "サントリーホール",
-   "performers": [
-    "指揮：下野竜也",
-    "チェロ：宮田大"
-   ],
-   "program": [
-    "三善晃：祝典序曲",
-    "芥川也寸志：チェロとオーケストラのためのコンチェルト・オスティナート",
-    "ブルックナー：交響曲 第0番 ニ短調"
-   ],
-   "url": "https://tokyosymphony.jp/concert/57577/",
-   "key": "東響|2026-12-12|18:00|第748回 定期演奏会",
-   "okepi": [
-    "5371947",
-    "5369549",
-    "5358166",
-    "5362975",
-    "5358096",
-    "5249654",
-    "5360026",
-    "5339316",
-    "5356430",
-    "5359787"
-   ]
-  },
   {
    "orchestra": "東響",
    "date": "2026-12-13",
@@ -55,7 +23,6 @@
    "okepi": [
     "5355602",
     "5342504",
-    "5366668",
     "5367816"
    ]
   },
@@ -336,6 +303,7 @@
    "url": "https://www.nhkso.or.jp/concert/20261223.html",
    "key": "N響|2026-12-23|19:00|かんぽ生命 presents<br>N響第九 Special Concert",
    "okepi": [
+    "5372537",
     "5371311"
    ]
   },
@@ -512,7 +480,10 @@
     "『レ・ミゼラブル』から夢やぶれて ♥、星よ ★"
    ],
    "url": "https://tokyosymphony.jp/concert/62548/",
-   "key": "東響|2026-12-31|15:00|MUZAジルベスターコンサート2026"
+   "key": "東響|2026-12-31|15:00|MUZAジルベスターコンサート2026",
+   "okepi": [
+    "5372504"
+   ]
   },
   {
    "orchestra": "東響",
@@ -659,7 +630,7 @@
    "key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート",
    "okepi": [
     "5372361",
-    "5370479",
+    "5372694",
     "5338251",
     "5328084",
     "5366929"
@@ -1183,11 +1154,11 @@
    "url": "https://www.nhkso.or.jp/concert/202702A.html",
    "key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム",
    "okepi": [
-    "5365254",
     "5363365",
-    "5370670",
+    "5365254",
     "5286570",
     "5352960",
+    "5370670",
     "5337277"
    ]
   },
@@ -3037,8 +3008,7 @@
    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4222",
    "key": "都響|2027-09-03|19:00|第1072回定期演奏会Bシリーズ",
    "okepi": [
-    "5368372",
-    "5366537"
+    "5368372"
    ]
   },
   {
@@ -4058,166 +4028,6 @@
  ],
  "okepi": [
   {
-   "id": "5371947",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東響定期 下野指揮 ブルックナーほか",
-   "hall": "サントリーホール(東京)",
-   "seat": "C席2階ステージ真横",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 2000,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5371947",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5369549",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東響定期 下野指揮 三善芥川ブルックナー",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席2階LBまたはRBの通路側",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3500,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5369549",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5358166",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東響/下野 残席稀少 会員価格未満通路側",
-   "hall": "サントリーホール(東京)",
-   "seat": "Ｓ席２階ＬＣ１列一桁台通路側",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3800,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5358166",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5362975",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東京交響楽団 第748回定期演奏会",
-   "hall": "サントリーホール(東京)",
-   "seat": "Ａ席：１階３列１６〜２２番内",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5362975",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5358096",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "下野竜也指揮『ブルックナー交響曲０番』",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席1階12列中央ブロック",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3600,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5358096",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5249654",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東京交響楽団 第748回定期演奏会",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席1階10列",
-   "count": "2枚バラ可",
-   "trade": "譲渡価格",
-   "price": 5000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5249654",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5360026",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "下野竜也指揮東京交響楽団定期 Vc：宮田大",
-   "hall": "サントリーホール(東京)",
-   "seat": "Ｓ席２階ＲＣ４列",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 5000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5360026",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5339316",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "値下げ東京交響楽団第748定期",
-   "hall": "サントリーホール大(東京)",
-   "seat": "S席2階C1列30番台",
-   "count": "2枚バラ可",
-   "trade": "譲渡価格",
-   "price": 4000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5339316",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5356430",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東京交響楽団 第７４８回定期演奏会",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席2階RB8列3番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 5000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5356430",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
-   "id": "5359787",
-   "orchestra": "東響",
-   "date": "2026-12-12",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "東京交響楽団第748回定期演奏会",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席２階LB9列14～15番端席",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3610,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5359787",
-   "concert_key": "東響|2026-12-12|18:00|第748回 定期演奏会"
-  },
-  {
    "id": "5368429",
    "orchestra": "都響",
    "date": "2026-12-13",
@@ -4295,22 +4105,6 @@
    "price": 5000,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5342504",
-   "concert_key": "東響|2026-12-13|14:00|川崎定期演奏会 第108回"
-  },
-  {
-   "id": "5366668",
-   "orchestra": "東響",
-   "date": "2026-12-13",
-   "weekday": "日",
-   "time": "14:00",
-   "title": "下野竜也指揮 東京交響楽団 ブルックナー０番",
-   "hall": "ミューザ川崎シンフォニーホール(神奈川)",
-   "seat": "Ｓ席２階ＣＢ35-41番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3500,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5366668",
    "concert_key": "東響|2026-12-13|14:00|川崎定期演奏会 第108回"
   },
   {
@@ -4570,6 +4364,22 @@
    "concert_key": "都響|2026-12-22|19:00|Erde Quartet"
   },
   {
+   "id": "5372537",
+   "orchestra": "N響",
+   "date": "2026-12-23",
+   "weekday": "水",
+   "time": "19:00",
+   "title": "かんぽ生命 presents N響第九 Special Concert B席",
+   "hall": "サントリーホール(東京)",
+   "seat": "B席2階LA3-5列10番台後半",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 11700,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5372537",
+   "concert_key": "N響|2026-12-23|19:00|かんぽ生命 presents<br>N響第九 Special Concert"
+  },
+  {
    "id": "5371311",
    "orchestra": "N響",
    "date": "2026-12-23",
@@ -4618,6 +4428,22 @@
    "concert_key": "東響|2026-12-28|18:30|「第九」2026"
   },
   {
+   "id": "5372504",
+   "orchestra": "東響",
+   "date": "2026-12-31",
+   "weekday": "木",
+   "time": "10:55",
+   "title": "ベートーヴェンは凄い! 全曲連続演奏会 D席",
+   "hall": "東京芸術劇場コンサートホール(東京)",
+   "seat": "D席3階K列20番台",
+   "count": "1枚",
+   "trade": "交換希望",
+   "price": null,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5372504",
+   "concert_key": "東響|2026-12-31|15:00|MUZAジルベスターコンサート2026"
+  },
+  {
    "id": "5372361",
    "orchestra": "N響",
    "date": "2027-01-10",
@@ -4628,25 +4454,25 @@
    "seat": "A席2階R14列ひと桁台",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 10000,
+   "price": 9500,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5372361",
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
-   "id": "5370479",
+   "id": "5372694",
    "orchestra": "N響",
    "date": "2027-01-10",
    "weekday": "日",
    "time": "15:00",
-   "title": "N響ニューイヤーコンサート フォークト＆ニールント",
+   "title": "創立100年記念N響ニューイヤーコンサート",
    "hall": "NHKホール(東京)",
-   "seat": "C席3階1列中央ブロック通路寄り",
+   "seat": "S席C14列目20番台後半",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 5900,
+   "price": 12500,
    "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5370479",
+   "url": "https://okepi.net/bbs/posting/detail/5372694",
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
@@ -4818,7 +4644,7 @@
    "seat": "B席シルバー３階RB-D列１ケタ",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 3500,
+   "price": 3200,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5370732",
    "concert_key": "都響|2027-01-21|14:00|第1060回定期演奏会Cシリーズ（平日昼）"
@@ -5014,22 +4840,6 @@
    "concert_key": "N響|2027-02-06|18:00|第2082回 定期公演 Aプログラム"
   },
   {
-   "id": "5365254",
-   "orchestra": "N響",
-   "date": "2027-02-07",
-   "weekday": "日",
-   "time": "14:00",
-   "title": "N響 第2082回 定期公演Aプログラム2日目",
-   "hall": "NHKホール(東京)",
-   "seat": "３階C7列",
-   "count": "2枚バラ可",
-   "trade": "譲渡価格",
-   "price": 2500,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5365254",
-   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
-  },
-  {
    "id": "5363365",
    "orchestra": "N響",
    "date": "2027-02-07",
@@ -5046,19 +4856,19 @@
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
-   "id": "5370670",
+   "id": "5365254",
    "orchestra": "N響",
    "date": "2027-02-07",
    "weekday": "日",
    "time": "14:00",
-   "title": "坂東玉三郎コンサート with N響メンバー",
-   "hall": "紀尾井ホール(東京)",
-   "seat": "SS席1階8列1番～15番",
-   "count": "1枚",
+   "title": "N響 第2082回 定期公演Aプログラム2日目",
+   "hall": "NHKホール(東京)",
+   "seat": "３階C7列",
+   "count": "2枚バラ可",
    "trade": "譲渡価格",
-   "price": 18000,
+   "price": 2500,
    "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5370670",
+   "url": "https://okepi.net/bbs/posting/detail/5365254",
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
@@ -5094,6 +4904,22 @@
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
+   "id": "5370670",
+   "orchestra": "N響",
+   "date": "2027-02-07",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "坂東玉三郎コンサート with N響メンバー",
+   "hall": "紀尾井ホール(東京)",
+   "seat": "SS席1階8列1番～15番",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 18000,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5370670",
+   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
+  },
+  {
    "id": "5337277",
    "orchestra": "N響",
    "date": "2027-02-07",
@@ -5108,21 +4934,6 @@
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5337277",
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
-  },
-  {
-   "id": "5371673",
-   "orchestra": "都響",
-   "date": "2027-02-10",
-   "weekday": "水",
-   "time": "14:00",
-   "title": "(2028年公演です)都響Cシリーズ S席(ユニバーサル割) 2階 2列目 通路側 上手 ブルックナー5番 @東京芸術劇場 第1081回定期演奏会",
-   "hall": "東京芸術劇場(東京)",
-   "seat": "S席2階通路側上手",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3500,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5371673"
   },
   {
    "id": "5333666",
@@ -5572,22 +5383,6 @@
    "concert_key": "都響|2027-09-03|19:00|第1072回定期演奏会Bシリーズ"
   },
   {
-   "id": "5366537",
-   "orchestra": "都響",
-   "date": "2027-09-03",
-   "weekday": "金",
-   "time": "19:00",
-   "title": "都響Bシリーズ S席 ユニバーサル割 2階 LC2列～6列 通路側 アルプス交響曲 @サントリーホール 第1072回定期演奏会",
-   "hall": "サントリーホール(東京)",
-   "seat": "2階S席LC2列～6列通路側",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3950,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5366537",
-   "concert_key": "都響|2027-09-03|19:00|第1072回定期演奏会Bシリーズ"
-  },
-  {
    "id": "5371602",
    "orchestra": "都響",
    "date": "2027-09-25",
@@ -5629,9 +5424,8 @@
    "label": "東響会員先行発売",
    "target": "定期会員券",
    "type": "定期会員券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
@@ -5644,9 +5438,8 @@
    "label": "オンライン先行発売",
    "target": "定期会員券",
    "type": "定期会員券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
@@ -5659,9 +5452,8 @@
    "label": "一般発売",
    "target": "定期会員券",
    "type": "定期会員券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
@@ -5719,9 +5511,8 @@
    "label": "東響会員先行発売",
    "target": "選べるプラン・1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
@@ -5734,9 +5525,8 @@
    "label": "オンライン先行発売",
    "target": "選べるプラン・1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
@@ -5749,9 +5539,8 @@
    "label": "一般発売",
    "target": "選べるプラン・1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57577/",
+   "url": "https://tokyosymphony.jp/concert/57598/",
    "concerts": [
-    "東響|2026-12-12|18:00|第748回 定期演奏会",
     "東響|2026-12-13|14:00|川崎定期演奏会 第108回",
     "東響|2027-02-28|14:00|川崎定期演奏会 第109回"
    ]
