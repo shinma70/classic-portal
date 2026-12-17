@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:29",
+ "updated": "2026-12-17T10:45",
  "concerts": [
   {
    "orchestra": "N響",
@@ -78,7 +78,6 @@
     "5366869",
     "5359312",
     "5374557",
-    "5364473",
     "5172823"
    ]
   },
@@ -159,6 +158,7 @@
    "url": "https://www.nhkso.or.jp/concert/202612No9.html",
    "key": "N響|2026-12-20|14:00|ベートーヴェン<br>「第9」演奏会",
    "okepi": [
+    "5375995",
     "5374912"
    ]
   },
@@ -671,8 +671,7 @@
    "url": "https://www.nhkso.or.jp/concert/202701A.html",
    "key": "N響|2027-01-16|18:00|第2080回 定期公演 Aプログラム",
    "okepi": [
-    "5372279",
-    "5370136"
+    "5372279"
    ]
   },
   {
@@ -1184,8 +1183,8 @@
     "5286570",
     "5363365",
     "5373259",
-    "5370670",
     "5365254",
+    "5370670",
     "5374496",
     "5337277"
    ]
@@ -2122,7 +2121,8 @@
    "url": "https://www.nhkso.or.jp/concert/202704A.html",
    "key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム",
    "okepi": [
-    "5369875"
+    "5369875",
+    "5376119"
    ]
   },
   {
@@ -2761,7 +2761,10 @@
     "ブルックナー／交響曲 第3番 ニ短調「ワーグナー」（第3稿／1889）"
    ],
    "url": "https://www.nhkso.or.jp/concert/202706A.html",
-   "key": "N響|2027-06-06|14:00|第2088回 定期公演 Aプログラム"
+   "key": "N響|2027-06-06|14:00|第2088回 定期公演 Aプログラム",
+   "okepi": [
+    "5376133"
+   ]
   },
   {
    "orchestra": "N響",
@@ -2932,7 +2935,8 @@
    "url": "https://tokyosymphony.jp/concert/61954/",
    "key": "東響|2027-06-26|18:00|第751回 定期演奏会",
    "okepi": [
-    "5373328"
+    "5373328",
+    "5376391"
    ]
   },
   {
@@ -3215,8 +3219,7 @@
    "url": "https://tokyosymphony.jp/concert/61958/",
    "key": "東響|2027-08-28|18:00|第753回 定期演奏会",
    "okepi": [
-    "5360360",
-    "5373334"
+    "5360360"
    ]
   },
   {
@@ -4303,7 +4306,7 @@
    "seat": "A席1階4列10番台",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 3550,
+   "price": 3200,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5367107",
    "concert_key": "都響|2026-12-18|19:00|第1059回定期演奏会Bシリーズ"
@@ -4319,7 +4322,7 @@
    "seat": "S席2階RB5列６～10番内",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 3500,
+   "price": 2500,
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5374244",
    "concert_key": "都響|2026-12-18|19:00|第1059回定期演奏会Bシリーズ"
@@ -4405,22 +4408,6 @@
    "concert_key": "都響|2026-12-18|19:00|第1059回定期演奏会Bシリーズ"
   },
   {
-   "id": "5364473",
-   "orchestra": "都響",
-   "date": "2026-12-18",
-   "weekday": "金",
-   "time": "19:00",
-   "title": "東京都交響楽団 Bシリーズ",
-   "hall": "サントリーホール(東京)",
-   "seat": "ユースS席RCブロック最前列",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 2500,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5364473",
-   "concert_key": "都響|2026-12-18|19:00|第1059回定期演奏会Bシリーズ"
-  },
-  {
    "id": "5172823",
    "orchestra": "都響",
    "date": "2026-12-18",
@@ -4467,6 +4454,22 @@
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5371700",
    "concert_key": "N響|2026-12-19|14:00|ベートーヴェン<br>「第9」演奏会"
+  },
+  {
+   "id": "5375995",
+   "orchestra": "N響",
+   "date": "2026-12-20",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "N響第九 コンビニ発券",
+   "hall": "NHKホール(東京)",
+   "seat": "C席3階C1列30番台",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 6750,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5375995",
+   "concert_key": "N響|2026-12-20|14:00|ベートーヴェン<br>「第9」演奏会"
   },
   {
    "id": "5374912",
@@ -4692,22 +4695,6 @@
    "concert_key": "N響|2027-01-16|18:00|第2080回 定期公演 Aプログラム"
   },
   {
-   "id": "5370136",
-   "orchestra": "N響",
-   "date": "2027-01-16",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "《完売 値下げ》NHK交響楽団 第2080回 定期公演(Aプログラム1日目)",
-   "hall": "NHKホール(東京)",
-   "seat": "A席2階C12列20番台",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 7500,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5370136",
-   "concert_key": "N響|2027-01-16|18:00|第2080回 定期公演 Aプログラム"
-  },
-  {
    "id": "5367044",
    "orchestra": "N響",
    "date": "2027-01-17",
@@ -4781,7 +4768,7 @@
    "seat": "B席シルバー３階RB-D列１ケタ",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 2800,
+   "price": 2500,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5370732",
    "concert_key": "都響|2027-01-21|14:00|第1060回定期演奏会Cシリーズ（平日昼）"
@@ -5041,22 +5028,6 @@
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
-   "id": "5370670",
-   "orchestra": "N響",
-   "date": "2027-02-07",
-   "weekday": "日",
-   "time": "14:00",
-   "title": "坂東玉三郎コンサート with N響メンバー",
-   "hall": "紀尾井ホール(東京)",
-   "seat": "SS席1階8列1番～15番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 18000,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5370670",
-   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
-  },
-  {
    "id": "5365254",
    "orchestra": "N響",
    "date": "2027-02-07",
@@ -5070,6 +5041,22 @@
    "price": 2500,
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5365254",
+   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
+  },
+  {
+   "id": "5370670",
+   "orchestra": "N響",
+   "date": "2027-02-07",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "坂東玉三郎コンサート with N響メンバー",
+   "hall": "紀尾井ホール(東京)",
+   "seat": "SS席1階8列1番～15番",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 18000,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5370670",
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
@@ -5392,6 +5379,22 @@
    "concert_key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム"
   },
   {
+   "id": "5376119",
+   "orchestra": "N響",
+   "date": "2027-04-11",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "N響Aシリーズ アルプス交響曲 メンデルスゾーン ヴァイオリン協奏曲 D席3階3列目 通路側 上手",
+   "hall": "NHKホール(東京)",
+   "seat": "D席3階3列通路側上手",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 3650,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5376119",
+   "concert_key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム"
+  },
+  {
    "id": "5358624",
    "orchestra": "N響",
    "date": "2027-04-15",
@@ -5504,6 +5507,22 @@
    "concert_key": "都響|2027-05-20|14:00|第1066回定期演奏会Cシリーズ"
   },
   {
+   "id": "5376133",
+   "orchestra": "N響",
+   "date": "2027-06-06",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "N響Aシリーズ ブルックナー3番 モーツァルト35番ハフナー D席3階3列目 通路側 上手 第2088回 定期公演 Aプログラム",
+   "hall": "NHKホール(東京)",
+   "seat": "D席3階3列通路側上手",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 3650,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5376133",
+   "concert_key": "N響|2027-06-06|14:00|第2088回 定期公演 Aプログラム"
+  },
+  {
    "id": "5373328",
    "orchestra": "東響",
    "date": "2027-06-26",
@@ -5517,6 +5536,22 @@
    "price": 4650,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5373328",
+   "concert_key": "東響|2027-06-26|18:00|第751回 定期演奏会"
+  },
+  {
+   "id": "5376391",
+   "orchestra": "東響",
+   "date": "2027-06-26",
+   "weekday": "土",
+   "time": "18:00",
+   "title": "東京交響楽団第751回 定期演奏会(２枚)",
+   "hall": "ミューザ川崎(東京)",
+   "seat": "S席１階C５列20番台",
+   "count": "2枚セット",
+   "trade": "交換希望",
+   "price": null,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5376391",
    "concert_key": "東響|2027-06-26|18:00|第751回 定期演奏会"
   },
   {
@@ -5597,22 +5632,6 @@
    "price": 2810,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5360360",
-   "concert_key": "東響|2027-08-28|18:00|第753回 定期演奏会"
-  },
-  {
-   "id": "5373334",
-   "orchestra": "東響",
-   "date": "2027-08-28",
-   "weekday": "土",
-   "time": "18:00",
-   "title": "原田慶太楼 東京交響楽団 ブルッフ Vn協奏曲プライス交響曲第1番ほか",
-   "hall": "ミューザ川崎(東京)",
-   "seat": "S席2階CA3～4列10番台前半",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 4456,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5373334",
    "concert_key": "東響|2027-08-28|18:00|第753回 定期演奏会"
   },
   {
