@@ -1,35 +1,6 @@
 {
- "updated": "2026-12-28T09:49",
+ "updated": "2026-12-29T12:35",
  "concerts": [
-  {
-   "orchestra": "東響",
-   "date": "2026-12-28",
-   "weekday": "月",
-   "time": "18:30",
-   "title": "「第九」2026",
-   "series": "",
-   "hall": "サントリーホール",
-   "performers": [
-    "指揮：ユベール・スダーン",
-    "ソプラノ：三宅理恵",
-    "メゾソプラノ：小泉詠子",
-    "テノール：村上公太",
-    "バリトン：甲斐栄次郎",
-    "合唱：東響コーラス",
-    "合唱指揮：根本卓也",
-    "合唱指揮アシスタント：平石章人"
-   ],
-   "program": [
-    "ベートーヴェン：交響曲 第9番 二短調 op.125「合唱付」"
-   ],
-   "url": "https://tokyosymphony.jp/concert/57882/",
-   "key": "東響|2026-12-28|18:30|「第九」2026",
-   "okepi": [
-    "5381406",
-    "5380864",
-    "5379079"
-   ]
-  },
   {
    "orchestra": "東響",
    "date": "2026-12-29",
@@ -54,6 +25,8 @@
    "url": "https://tokyosymphony.jp/concert/57891/",
    "key": "東響|2026-12-29|14:00|「第九」2026",
    "okepi": [
+    "5385528",
+    "5385240",
     "5381390"
    ]
   },
@@ -440,7 +413,8 @@
    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4108",
    "key": "都響|2027-01-21|14:00|第1060回定期演奏会Cシリーズ（平日昼）",
    "okepi": [
-    "5380640"
+    "5380640",
+    "5385642"
    ]
   },
   {
@@ -875,8 +849,8 @@
    "url": "https://www.nhkso.or.jp/concert/202702A.html",
    "key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム",
    "okepi": [
-    "5352960",
     "5286570",
+    "5352960",
     "5373259",
     "5377630",
     "5365254",
@@ -1103,7 +1077,11 @@
     "ブルックナー：交響曲第0番 ニ短調 WAB100（ノヴァーク版）"
    ],
    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4113",
-   "key": "都響|2027-02-18|14:00|第1062回定期演奏会Cシリーズ（平日昼）"
+   "key": "都響|2027-02-18|14:00|第1062回定期演奏会Cシリーズ（平日昼）",
+   "okepi": [
+    "5385077",
+    "5385075"
+   ]
   },
   {
    "orchestra": "東響",
@@ -1899,7 +1877,6 @@
    "url": "https://www.nhkso.or.jp/concert/20270415_16.html",
    "key": "N響|2027-04-15|19:00|特別公演 東京芸術劇場シリーズ",
    "okepi": [
-    "5358624",
     "5371455"
    ]
   },
@@ -4022,67 +3999,36 @@
  ],
  "okepi": [
   {
-   "id": "5384157",
-   "orchestra": "都響",
-   "date": "2026-12-28",
-   "weekday": "月",
-   "time": "18:30",
-   "title": "東京都交響楽団 特別演奏会「第九」2026",
-   "hall": "サントリーホール(東京)",
-   "seat": "２階P席通路側",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 4000,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5384157"
-  },
-  {
-   "id": "5381406",
+   "id": "5385528",
    "orchestra": "東響",
-   "date": "2026-12-28",
-   "weekday": "月",
-   "time": "18:30",
+   "date": "2026-12-29",
+   "weekday": "火",
+   "time": "14:00",
    "title": "東響第九 (スダーン指揮に変更)",
    "hall": "サントリーホール(東京)",
-   "seat": "C席2階Pブロック",
+   "seat": "A席1階左右通路側",
    "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 7500,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5385528",
+   "concert_key": "東響|2026-12-29|14:00|「第九」2026"
+  },
+  {
+   "id": "5385240",
+   "orchestra": "東響",
+   "date": "2026-12-29",
+   "weekday": "火",
+   "time": "14:00",
+   "title": "東響 第九(会場手渡し)",
+   "hall": "サントリーホール(東京)",
+   "seat": "Pブロック４列10番台",
+   "count": "2枚バラ可",
    "trade": "譲渡価格",
    "price": 3600,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5381406",
-   "concert_key": "東響|2026-12-28|18:30|「第九」2026"
-  },
-  {
-   "id": "5380864",
-   "orchestra": "東響",
-   "date": "2026-12-28",
-   "weekday": "月",
-   "time": "18:30",
-   "title": "東響 特別演奏会 第九2026 完売公演",
-   "hall": "サントリーホール(東京)",
-   "seat": "A席2階RDの通路寄",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 9000,
    "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5380864",
-   "concert_key": "東響|2026-12-28|18:30|「第九」2026"
-  },
-  {
-   "id": "5379079",
-   "orchestra": "東響",
-   "date": "2026-12-28",
-   "weekday": "月",
-   "time": "18:30",
-   "title": "ヴィオッティ指揮 東京交響楽団 「第九」2026",
-   "hall": "サントリーホール(東京)",
-   "seat": "S席2階LB1列",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 12000,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5379079",
-   "concert_key": "東響|2026-12-28|18:30|「第九」2026"
+   "url": "https://okepi.net/bbs/posting/detail/5385240",
+   "concert_key": "東響|2026-12-29|14:00|「第九」2026"
   },
   {
    "id": "5381390",
@@ -4202,7 +4148,7 @@
    "date": "2027-01-10",
    "weekday": "日",
    "time": "19:00",
-   "title": "日本フィル交響楽団 第267回芸劇シリーズ カーチュンウォン 児玉隼人 ご希望により(完売)1/16 N響Aプロ",
+   "title": "日本フィル 芸劇シリーズ カーチュンウォン 児玉隼人 ご希望により(完売)1/16 N響Aプロか(完売席種)4/8ばらの騎士D席",
    "hall": "東京芸術劇場(東京)",
    "seat": "Ｄ席3階H列20番台",
    "count": "1枚",
@@ -4339,6 +4285,22 @@
    "concert_key": "都響|2027-01-21|14:00|第1060回定期演奏会Cシリーズ（平日昼）"
   },
   {
+   "id": "5385642",
+   "orchestra": "都響",
+   "date": "2027-01-21",
+   "weekday": "木",
+   "time": "14:00",
+   "title": "東京都交響楽団 定期演奏会Cシリーズ 指揮：沖澤のどか",
+   "hall": "東京芸術劇場（池袋）(東京)",
+   "seat": "A席(2階L列通路側）",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 5300,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5385642",
+   "concert_key": "都響|2027-01-21|14:00|第1060回定期演奏会Cシリーズ（平日昼）"
+  },
+  {
    "id": "5334891",
    "orchestra": "N響",
    "date": "2027-01-22",
@@ -4461,7 +4423,7 @@
    "seat": "A席2階R列一桁台後半",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 6100,
+   "price": 6000,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5335011"
   },
@@ -4562,22 +4524,6 @@
    "concert_key": "N響|2027-02-06|18:00|第2082回 定期公演 Aプログラム"
   },
   {
-   "id": "5352960",
-   "orchestra": "N響",
-   "date": "2027-02-07",
-   "weekday": "日",
-   "time": "14:00",
-   "title": "N響 U29",
-   "hall": "NHKホール(東京)",
-   "seat": "A席1階L11列一桁",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5352960",
-   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
-  },
-  {
    "id": "5286570",
    "orchestra": "N響",
    "date": "2027-02-07",
@@ -4591,6 +4537,22 @@
    "price": 5525,
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5286570",
+   "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
+  },
+  {
+   "id": "5352960",
+   "orchestra": "N響",
+   "date": "2027-02-07",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "N響 U29",
+   "hall": "NHKホール(東京)",
+   "seat": "A席1階L11列一桁",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 3000,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5352960",
    "concert_key": "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム"
   },
   {
@@ -4736,6 +4698,38 @@
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5380644",
    "concert_key": "都響|2027-02-12|19:00|都響スペシャル（2/12） 【前売予定枚数終了】"
+  },
+  {
+   "id": "5385077",
+   "orchestra": "都響",
+   "date": "2027-02-18",
+   "weekday": "木",
+   "time": "14:00",
+   "title": "東京都交響楽団 第1062回 定期演奏会Cシリーズ(シルバー65歳以上)",
+   "hall": "東京芸術劇場コンサートホール(東京)",
+   "seat": "B席3階B列50番台中盤",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 5200,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5385077",
+   "concert_key": "都響|2027-02-18|14:00|第1062回定期演奏会Cシリーズ（平日昼）"
+  },
+  {
+   "id": "5385075",
+   "orchestra": "都響",
+   "date": "2027-02-18",
+   "weekday": "木",
+   "time": "14:00",
+   "title": "東京都交響楽団 第1062回 定期演奏会Cシリーズ(シルバー65歳以上)",
+   "hall": "東京芸術劇場コンサートホール(東京)",
+   "seat": "A席2階L列30番台後半",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 6000,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5385075",
+   "concert_key": "都響|2027-02-18|14:00|第1062回定期演奏会Cシリーズ（平日昼）"
   },
   {
    "id": "5374291",
@@ -4943,22 +4937,6 @@
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5378119",
    "concert_key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム"
-  },
-  {
-   "id": "5358624",
-   "orchestra": "N響",
-   "date": "2027-04-15",
-   "weekday": "木",
-   "time": "19:00",
-   "title": "Ｎ響『特別演奏会セット』最安席［ルイージ/沖澤/ソヒエフ］初日",
-   "hall": "東京芸術劇場(東京)",
-   "seat": "３階Ｈ列《通路側》…",
-   "count": "3枚以上セット",
-   "trade": "譲渡価格",
-   "price": 15900,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5358624",
-   "concert_key": "N響|2027-04-15|19:00|特別公演 東京芸術劇場シリーズ"
   },
   {
    "id": "5371455",
@@ -5482,9 +5460,8 @@
    "label": "東響会員先行発売",
    "target": "1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57882/",
+   "url": "https://tokyosymphony.jp/concert/57891/",
    "concerts": [
-    "東響|2026-12-28|18:30|「第九」2026",
     "東響|2026-12-29|14:00|「第九」2026",
     "東響|2027-01-09|14:00|ニューイヤーコンサート 2027",
     "東響|2027-01-10|14:00|ニューイヤーコンサート2027"
@@ -5498,9 +5475,8 @@
    "label": "オンライン先行発売",
    "target": "1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57882/",
+   "url": "https://tokyosymphony.jp/concert/57891/",
    "concerts": [
-    "東響|2026-12-28|18:30|「第九」2026",
     "東響|2026-12-29|14:00|「第九」2026",
     "東響|2027-01-09|14:00|ニューイヤーコンサート 2027",
     "東響|2027-01-10|14:00|ニューイヤーコンサート2027"
@@ -5557,9 +5533,8 @@
    "label": "一般発売",
    "target": "1回券",
    "type": "1回券",
-   "url": "https://tokyosymphony.jp/concert/57882/",
+   "url": "https://tokyosymphony.jp/concert/57891/",
    "concerts": [
-    "東響|2026-12-28|18:30|「第九」2026",
     "東響|2026-12-29|14:00|「第九」2026",
     "東響|2027-01-09|14:00|ニューイヤーコンサート 2027",
     "東響|2027-01-10|14:00|ニューイヤーコンサート2027"
@@ -5720,19 +5695,6 @@
     "N響|2027-02-07|14:00|第2082回 定期公演 Aプログラム",
     "N響|2027-02-12|19:00|第2083回 定期公演 Cプログラム",
     "N響|2027-02-13|14:00|第2083回 定期公演 Cプログラム"
-   ]
-  },
-  {
-   "orchestra": "都響",
-   "date": "2026-11-16",
-   "weekday": "月",
-   "time": "",
-   "label": "一般発売",
-   "target": "1回券",
-   "type": "1回券",
-   "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4254",
-   "concerts": [
-    "都響|2027-01-08|14:00|とつかニューイヤーコンサート2027 〜魅惑の出逢い「クラシック音楽×映画」〜"
    ]
   },
   {
