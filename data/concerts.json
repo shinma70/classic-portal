@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-31T10:34",
+ "updated": "2027-01-01T10:50",
  "concerts": [
-  {
-   "orchestra": "東響",
-   "date": "2026-12-31",
-   "weekday": "木",
-   "time": "15:00",
-   "title": "MUZAジルベスターコンサート2026",
-   "series": "",
-   "hall": "ミューザ川崎シンフォニーホール",
-   "performers": [
-    "指揮：大友直人（東京交響楽団 名誉客演指揮者）",
-    "ゲスト・ヴォーカル：岡 幸二郎★、昆 夏美♥",
-    "管弦楽：東京交響楽団"
-   ],
-   "program": [
-    "アンダーソン： 舞踏会の美女",
-    "ウェーバー：舞踏への勧誘 op.65",
-    "J.シュトラウスⅡ世：春の声 op.410",
-    "グノー：歌劇『ファウスト』から Ⅴ.トロイの娘たちの踊り",
-    "ストラヴィンスキー：バレエ組曲『火の鳥』（1919年版）からⅤ. 魔王カスチェイの踊り、Ⅵ. 子守歌、Ⅶ. 終曲",
-    "『オペラ座の怪人』から序曲、The Music Of The Night ★、All I Ask Of You★♥",
-    "ラヴェル：組曲『マ・メール・ロワ』から Ⅳ. 美女と野獣の対話",
-    "『美女と野獣』から美女と野獣 ♥、愛せぬならば ★、時は永遠に ♥",
-    "『レ・ミゼラブル』から夢やぶれて ♥、星よ ★"
-   ],
-   "url": "https://tokyosymphony.jp/concert/62548/",
-   "key": "東響|2026-12-31|15:00|MUZAジルベスターコンサート2026"
-  },
   {
    "orchestra": "東響",
    "date": "2027-01-06",
@@ -175,13 +148,12 @@
    "url": "https://www.nhkso.or.jp/concert/20270110_11.html",
    "key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート",
    "okepi": [
-    "5386496",
     "5386454",
-    "5338251",
     "5328084",
+    "5386496",
     "5386144",
-    "5374673",
-    "5383833"
+    "5338251",
+    "5374673"
    ]
   },
   {
@@ -2974,7 +2946,10 @@
     "R.シュトラウス：アルプス交響曲 op.64"
    ],
    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4223",
-   "key": "都響|2027-09-04|14:00|第1073回定期演奏会Aシリーズ"
+   "key": "都響|2027-09-04|14:00|第1073回定期演奏会Aシリーズ",
+   "okepi": [
+    "5363343"
+   ]
   },
   {
    "orchestra": "東響",
@@ -3994,22 +3969,6 @@
    "concert_key": "東響|2027-01-10|14:00|ニューイヤーコンサート2027"
   },
   {
-   "id": "5386496",
-   "orchestra": "N響",
-   "date": "2027-01-10",
-   "weekday": "日",
-   "time": "15:00",
-   "title": "N響ニューイヤーコンサート初日",
-   "hall": "NHKホール(東京)",
-   "seat": "A席1階L2列1〜5番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 10000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5386496",
-   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
-  },
-  {
    "id": "5386454",
    "orchestra": "N響",
    "date": "2027-01-10",
@@ -4017,28 +3976,12 @@
    "time": "15:00",
    "title": "N響ニューイヤーコンサート",
    "hall": "NHKホール(東京)",
-   "seat": "D席３階Ｌ10列通路側",
+   "seat": "3階L10列通路側",
    "count": "1枚",
    "trade": "譲渡価格",
    "price": 5400,
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5386454",
-   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
-  },
-  {
-   "id": "5338251",
-   "orchestra": "N響",
-   "date": "2027-01-10",
-   "weekday": "日",
-   "time": "15:00",
-   "title": "創立100 年 N響ニューイヤーコンサート U-29",
-   "hall": "NHKホール(東京)",
-   "seat": "A席ユース2階L12列",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 4500,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5338251",
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
@@ -4058,6 +4001,22 @@
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
+   "id": "5386496",
+   "orchestra": "N響",
+   "date": "2027-01-10",
+   "weekday": "日",
+   "time": "15:00",
+   "title": "N響ニューイヤーコンサート初日",
+   "hall": "NHKホール(東京)",
+   "seat": "A席1階L2列1〜5番",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 9000,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5386496",
+   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
+  },
+  {
    "id": "5386144",
    "orchestra": "N響",
    "date": "2027-01-10",
@@ -4074,6 +4033,22 @@
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
+   "id": "5338251",
+   "orchestra": "N響",
+   "date": "2027-01-10",
+   "weekday": "日",
+   "time": "15:00",
+   "title": "創立100 年 N響ニューイヤーコンサート U-29",
+   "hall": "NHKホール(東京)",
+   "seat": "A席ユース2階L12列",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 4500,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5338251",
+   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
+  },
+  {
    "id": "5374673",
    "orchestra": "N響",
    "date": "2027-01-10",
@@ -4087,22 +4062,6 @@
    "price": 12000,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5374673",
-   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
-  },
-  {
-   "id": "5383833",
-   "orchestra": "N響",
-   "date": "2027-01-10",
-   "weekday": "日",
-   "time": "19:00",
-   "title": "日本フィル 芸劇シリーズ カーチュンウォン 児玉隼人 ご希望により(完売)1/16 N響Aプロか(完売席種)4/8ばらの騎士D席",
-   "hall": "東京芸術劇場(東京)",
-   "seat": "Ｄ席3階H列20番台",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 3150,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5383833",
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
@@ -4928,7 +4887,7 @@
    "seat": "S席2階CA3～4列10番台前半",
    "count": "1枚",
    "trade": "譲渡価格",
-   "price": 4500,
+   "price": 4250,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5373323",
    "concert_key": "東響|2027-04-24|18:00|第749回 定期演奏会"
@@ -5022,7 +4981,7 @@
    "title": "N響/NHK交響楽団/第2088回定期/A-2/ブルックナー/ソヒエフ",
    "hall": "NHKホール(東京)",
    "seat": "B席1階",
-   "count": "2枚バラ可",
+   "count": "1枚",
    "trade": "譲渡価格",
    "price": 5525,
    "discounted": false,
@@ -5172,6 +5131,22 @@
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5368372",
    "concert_key": "都響|2027-09-03|19:00|第1072回定期演奏会Bシリーズ"
+  },
+  {
+   "id": "5363343",
+   "orchestra": "都響",
+   "date": "2027-09-04",
+   "weekday": "土",
+   "time": "14:00",
+   "title": "ルスティオーニ＆都響 アルプス交響曲 １階前方センター通路",
+   "hall": "東京芸術劇場コンサートホール(東京)",
+   "seat": "A席１階前方センター通路側席",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 5000,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5363343",
+   "concert_key": "都響|2027-09-04|14:00|第1073回定期演奏会Aシリーズ"
   },
   {
    "id": "5371602",
