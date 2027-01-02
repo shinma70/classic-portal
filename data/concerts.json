@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:50",
+ "updated": "2027-01-02T10:53",
  "concerts": [
   {
    "orchestra": "東響",
@@ -148,9 +148,9 @@
    "url": "https://www.nhkso.or.jp/concert/20270110_11.html",
    "key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート",
    "okepi": [
-    "5386454",
     "5328084",
     "5386496",
+    "5386454",
     "5386144",
     "5338251",
     "5374673"
@@ -427,6 +427,7 @@
    "url": "https://www.nhkso.or.jp/concert/202701C.html",
    "key": "N響|2027-01-23|14:00|第2081回 定期公演 Cプログラム",
    "okepi": [
+    "5387339",
     "5379682",
     "5383503"
    ]
@@ -920,8 +921,8 @@
    "url": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4112",
    "key": "都響|2027-02-12|19:00|都響スペシャル（2/12） 【前売予定枚数終了】",
    "okepi": [
-    "5375441",
-    "5380644"
+    "5380644",
+    "5375441"
    ]
   },
   {
@@ -1780,6 +1781,7 @@
    "key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム",
    "okepi": [
     "5369875",
+    "5387497",
     "5378119"
    ]
   },
@@ -2209,8 +2211,7 @@
    "key": "都響|2027-05-20|14:00|第1066回定期演奏会Cシリーズ",
    "okepi": [
     "5378665",
-    "5376658",
-    "5363047"
+    "5376658"
    ]
   },
   {
@@ -2838,10 +2839,7 @@
     "リムスキー＝コルサコフ：交響組曲「シェエラザード」op.35"
    ],
    "url": "https://tokyosymphony.jp/concert/62064/",
-   "key": "東響|2027-07-31|14:00|東京オペラシティシリーズ 第158回",
-   "okepi": [
-    "5371594"
-   ]
+   "key": "東響|2027-07-31|14:00|東京オペラシティシリーズ 第158回"
   },
   {
    "orchestra": "都響",
@@ -3969,22 +3967,6 @@
    "concert_key": "東響|2027-01-10|14:00|ニューイヤーコンサート2027"
   },
   {
-   "id": "5386454",
-   "orchestra": "N響",
-   "date": "2027-01-10",
-   "weekday": "日",
-   "time": "15:00",
-   "title": "N響ニューイヤーコンサート",
-   "hall": "NHKホール(東京)",
-   "seat": "3階L10列通路側",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 5400,
-   "discounted": false,
-   "url": "https://okepi.net/bbs/posting/detail/5386454",
-   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
-  },
-  {
    "id": "5328084",
    "orchestra": "N響",
    "date": "2027-01-10",
@@ -4014,6 +3996,22 @@
    "price": 9000,
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5386496",
+   "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
+  },
+  {
+   "id": "5386454",
+   "orchestra": "N響",
+   "date": "2027-01-10",
+   "weekday": "日",
+   "time": "15:00",
+   "title": "N響ニューイヤーコンサート",
+   "hall": "NHKホール(東京)",
+   "seat": "3階L10列通路側",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 5400,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5386454",
    "concert_key": "N響|2027-01-10|15:00|創立100年記念 N響ニューイヤーコンサート"
   },
   {
@@ -4269,6 +4267,22 @@
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5357467",
    "concert_key": "N響|2027-01-22|19:00|第2081回 定期公演 Cプログラム"
+  },
+  {
+   "id": "5387339",
+   "orchestra": "N響",
+   "date": "2027-01-23",
+   "weekday": "土",
+   "time": "14:00",
+   "title": "N響定期公演",
+   "hall": "NHKホール(東京)",
+   "seat": "E席３階L18列１０番台",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 2970,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5387339",
+   "concert_key": "N響|2027-01-23|14:00|第2081回 定期公演 Cプログラム"
   },
   {
    "id": "5379682",
@@ -4574,22 +4588,6 @@
    "concert_key": "N響|2027-02-12|19:00|第2083回 定期公演 Cプログラム"
   },
   {
-   "id": "5375441",
-   "orchestra": "都響",
-   "date": "2027-02-12",
-   "weekday": "金",
-   "time": "19:00",
-   "title": "(指揮者真正面)インバル都響マーラー｢7番夜の歌｣",
-   "hall": "サントリーホール(東京)",
-   "seat": "P席●列20番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 4800,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5375441",
-   "concert_key": "都響|2027-02-12|19:00|都響スペシャル（2/12） 【前売予定枚数終了】"
-  },
-  {
    "id": "5380644",
    "orchestra": "都響",
    "date": "2027-02-12",
@@ -4603,6 +4601,22 @@
    "price": 6400,
    "discounted": false,
    "url": "https://okepi.net/bbs/posting/detail/5380644",
+   "concert_key": "都響|2027-02-12|19:00|都響スペシャル（2/12） 【前売予定枚数終了】"
+  },
+  {
+   "id": "5375441",
+   "orchestra": "都響",
+   "date": "2027-02-12",
+   "weekday": "金",
+   "time": "19:00",
+   "title": "(指揮者真正面)インバル都響マーラー｢7番夜の歌｣",
+   "hall": "サントリーホール(東京)",
+   "seat": "P席●列20番",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 4800,
+   "discounted": true,
+   "url": "https://okepi.net/bbs/posting/detail/5375441",
    "concert_key": "都響|2027-02-12|19:00|都響スペシャル（2/12） 【前売予定枚数終了】"
   },
   {
@@ -4845,6 +4859,22 @@
    "concert_key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム"
   },
   {
+   "id": "5387497",
+   "orchestra": "N響",
+   "date": "2027-04-11",
+   "weekday": "日",
+   "time": "14:00",
+   "title": "N響定期公演 D席1枚(会員価格)",
+   "hall": "NHKホール(東京)",
+   "seat": "3階R1列20番台",
+   "count": "1枚",
+   "trade": "譲渡価格",
+   "price": 3655,
+   "discounted": false,
+   "url": "https://okepi.net/bbs/posting/detail/5387497",
+   "concert_key": "N響|2027-04-11|14:00|第2084回 定期公演 Aプログラム"
+  },
+  {
    "id": "5378119",
    "orchestra": "N響",
    "date": "2027-04-11",
@@ -4957,22 +4987,6 @@
    "concert_key": "都響|2027-05-20|14:00|第1066回定期演奏会Cシリーズ"
   },
   {
-   "id": "5363047",
-   "orchestra": "都響",
-   "date": "2027-05-20",
-   "weekday": "木",
-   "time": "14:00",
-   "title": "27/28 都響Cシリーズ年間会員券C席 2階RBA列10番台前半 全8公演分",
-   "hall": "東京芸術劇場(東京)",
-   "seat": "C席2階RBA列10番台前半",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 25000,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5363047",
-   "concert_key": "都響|2027-05-20|14:00|第1066回定期演奏会Cシリーズ"
-  },
-  {
    "id": "5376440",
    "orchestra": "N響",
    "date": "2027-06-06",
@@ -5067,22 +5081,6 @@
    "discounted": true,
    "url": "https://okepi.net/bbs/posting/detail/5359476",
    "concert_key": "N響|2027-07-04|15:30|第140回 オーチャード定期"
-  },
-  {
-   "id": "5371594",
-   "orchestra": "東響",
-   "date": "2027-07-31",
-   "weekday": "土",
-   "time": "14:00",
-   "title": "東響 チャイコフスキーPf協奏曲1 シェエラザード",
-   "hall": "東京オペラシティコンサートホール(東京)",
-   "seat": "A席2階R1列3-7番",
-   "count": "1枚",
-   "trade": "譲渡価格",
-   "price": 4100,
-   "discounted": true,
-   "url": "https://okepi.net/bbs/posting/detail/5371594",
-   "concert_key": "東響|2027-07-31|14:00|東京オペラシティシリーズ 第158回"
   },
   {
    "id": "5362828",
